@@ -45,7 +45,7 @@ function check(arr){
         
         console.log(`Sorted : ${isSorted(currentArr)}`)
 
-        if(item.output === result){
+        if(item.output === result){ // Checking result with tescase expected output
             console.log('Attempt Success')
         }else{
             console.log('Attempt failed')
